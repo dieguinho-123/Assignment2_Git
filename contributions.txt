@@ -1,0 +1,6 @@
+Git Concepts Learned:
+- Git Init: Initializes a local repository.
+- Git Add: Stages files for commits.
+- Git Commit: Saves the current state of the project.
+- Git Push: Uploads local changes to a remote server.
+- Git Branch: Creates an independent line of development.
