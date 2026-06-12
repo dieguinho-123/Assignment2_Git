@@ -1,1 +1,3 @@
 This is the initial setup for Assignment 2. We are learning how to use Git for version control and collaboration.
+
+This line was added remotely to simulate a teammate's contribution.
